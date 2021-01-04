@@ -1,5 +1,5 @@
 Üdvözöljük az Ogulilamelime wikiben! 
-![](https://i.imgur.com/QcUpu9W.png)
+
 1. lépés
 Töltse le a fájlokat a számítógépére, és csomagolja ki
 
